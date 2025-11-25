@@ -1,0 +1,5 @@
+#!/bin/sh
+
+set -xe
+
+cc -Wall -Wextra -lpng -fno-builtin -o main main.c actions.c image.c && ./main green_ambassador2.png && cat out.txt
